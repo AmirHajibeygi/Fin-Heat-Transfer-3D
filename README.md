@@ -1,4 +1,6 @@
-# Heat-transfer-3-Dimensiannal-Fin
+# Three-Dimensional Fin Heat-Transfer Study
+
+> **Project figures:** The geometry and problem illustrations below are shared with the related [two-dimensional fin study](https://github.com/AmirHajibeygi/Heat-transfer-Fin-2-Dimensionall); they illustrate the common setup and are not separate 3D simulation results.
 This repository features the 3D version of my previous Fin project. It provides an in-depth simulation and analysis of a specific fin structure. The code accurately models the fin's behavior in three dimensions, allowing detailed observation and precise results
 
 
