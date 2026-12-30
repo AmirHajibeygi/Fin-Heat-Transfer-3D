@@ -1,7 +1,7 @@
 # Three-Dimensional Fin Heat-Transfer Study
 
-> **Project figures:** The geometry and problem illustrations below are shared with the related [two-dimensional fin study](https://github.com/AmirHajibeygi/Heat-transfer-Fin-2-Dimensionall); they illustrate the common setup and are not separate 3D simulation results.
-This repository features the 3D version of my previous Fin project. It provides an in-depth simulation and analysis of a specific fin structure. The code accurately models the fin's behavior in three dimensions, allowing detailed observation and precise results
+> **Project figures:** The geometry and problem illustrations below are shared with the related [two-dimensional fin study](https://github.com/AmirHajibeygi/Fin-Heat-Transfer-2D); they illustrate the common setup and are not separate 3D simulation results.
+This repository features the 3D version of my previous Fin project. It provides an in-depth simulation and analysis of a specific fin structure. The supplied MATLAB scripts explore a discretized three-dimensional temperature field.
 
 
 
@@ -37,3 +37,8 @@ For the next mesh, divide the angle of the complete circle into 10 parts and mes
   -  3.  **At the moment when the minimum temperature reached 48 degrees, also find the maximum temperature in the disk and plot the temperature changes of these nodes over time and analyze the results.**
    
   -  4.  **Draw a three-dimensional graph of the temperature of the central nodes over the time calculated in Part 2. The axes of the graph should include the temperature and location of each node and time.**
+
+
+## Running and interpretation
+
+Open the two supplied MATLAB scripts in a compatible MATLAB installation and inspect the discretization, material properties, boundary conditions, and iteration settings before running. Some symbolic operations are used. The shared figures describe the setup; they are not independently reproduced outputs from these scripts. The numerical results have not been independently verified in this documentation update.
