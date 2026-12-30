@@ -1,5 +1,10 @@
 # Three-Dimensional Fin Heat-Transfer Study
 
+**HEAT TRANSFER · NUMERICAL MODELING**  
+[Research portfolio](https://github.com/AmirHajibeygi) · [All projects](https://github.com/AmirHajibeygi?tab=repositories)
+
+---
+
 > **Project figures:** The geometry and problem illustrations below are shared with the related [two-dimensional fin study](https://github.com/AmirHajibeygi/Fin-Heat-Transfer-2D); they illustrate the common setup and are not separate 3D simulation results.
 This repository features the 3D version of my previous Fin project. It provides an in-depth simulation and analysis of a specific fin structure. The supplied MATLAB scripts explore a discretized three-dimensional temperature field.
 
